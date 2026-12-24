@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/drive/1G09FBbYf-5wLp1vw54vfnO
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+[Support this project](https://sponsor.madebyseren.com/support?project=agentic-ai-final-project&lang=en)
